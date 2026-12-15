@@ -1,0 +1,26 @@
+{
+  "TaskName": "Steady-state visual evoked potential stimulation",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 50,
+  "EEGReference": "vertex electrode",
+  "EEGChannelCount": 64,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "HardwareFilters": {
+    "Bandpass": {
+      "HalfAmplitudeCutoffHz": [
+        0.1,
+        100
+      ]
+    },
+    "Notch": {
+      "CutoffHz": 50
+    }
+  },
+  "SoftwareFilters": "n/a",
+  "Manufacturer": "Neuroscan",
+  "ManufacturersModelName": "Synamps2",
+  "RecordingType": "discontinuous"
+}

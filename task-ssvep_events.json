@@ -1,0 +1,24 @@
+{
+  "onset": {
+    "Description": "Start of the deposited stimulus-locked epoch.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Documented visual-stimulation duration within each 5.14 s deposited epoch.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Stimulus modulation-depth condition.",
+    "Levels": {
+      "lowdepth": "Low modulation depth",
+      "highdepth": "High modulation depth"
+    }
+  },
+  "stimulus_frequency_hz": {
+    "Description": "Visual flicker frequency documented upstream.",
+    "Units": "Hz"
+  },
+  "block": {
+    "Description": "Upstream repetition block number within the condition and frequency."
+  }
+}

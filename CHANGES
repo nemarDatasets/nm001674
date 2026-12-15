@@ -1,0 +1,4 @@
+1.0.0 2026-12-15
+  - Converted all 15 EEG MAT files from 10.6084/m9.figshare.23641017.v1 into a BIDS derivative.
+  - Preserved 64 channels, 60 stimulus frequencies, two modulation depths, 12 blocks, and the four documented session frequency groups.
+  - Omitted the questionnaire-only Sub_score.mat and all unavailable items described by the paper.

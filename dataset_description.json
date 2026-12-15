@@ -1,0 +1,39 @@
+{
+  "Name": "An open dataset for human SSVEPs in the frequency range of 1-60 Hz",
+  "BIDSVersion": "1.10.1",
+  "DatasetType": "derivative",
+  "DatasetVersion": "1.0.0",
+  "Version": "1.0.0",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Meng Gu",
+    "Weihua Pei",
+    "Xiaorong Gao",
+    "Yijun Wang"
+  ],
+  "EthicsApprovals": [
+    "Every participant signed an informed consent form approved by the institution review board of Tsinghua University (NO. 20230058)."
+  ],
+  "HowToAcknowledge": "Cite the source dataset (10.6084/m9.figshare.23641017.v1) and Gu et al. (10.1038/s41597-024-03023-7).",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-024-03023-7"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.23641017.v1",
+      "URL": "https://doi.org/10.6084/m9.figshare.23641017.v1",
+      "Version": "1"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "h2-t1-s4 HDF5 epoch-to-BrainVision conversion",
+      "Version": "1.0.0",
+      "Description": "Ordering of deposited epoch values into discontinuous BrainVision recordings; float64 values cast to float32."
+    },
+    {
+      "Name": "Upstream acquisition and epoch extraction",
+      "Description": "Neuroscan Synamps2 acquisition at 1000 Hz with 0.1-100 Hz band-pass and 50 Hz notch filters; 5.14 s stimulus-locked epochs deposited upstream."
+    }
+  ]
+}
