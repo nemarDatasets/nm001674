@@ -35,5 +35,6 @@
       "Name": "Upstream acquisition and epoch extraction",
       "Description": "Neuroscan Synamps2 acquisition at 1000 Hz with 0.1-100 Hz band-pass and 50 Hz notch filters; 5.14 s stimulus-locked epochs deposited upstream."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001674"
 }
