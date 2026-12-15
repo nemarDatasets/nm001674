@@ -1,0 +1,78 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Meng Gu": {
+      "orcid": "0000-0001-5038-125X"
+    },
+    "Weihua Pei": {},
+    "Xiaorong Gao": {},
+    "Yijun Wang": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.23641017.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-024-03023-7",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001674",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001674",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "An open dataset for human SSVEPs in the frequency range of 1-60 Hz",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "26.47 GB (61 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "A BIDS EEG derivative of stimulus-locked steady-state visual evoked potential (SSVEP) epochs from a public Figshare release, covering stimulation frequencies of 1-60 Hz at two modulation depths. It contains 64-channel recordings from 15 participants, converted from pre-epoched MAT files into discontinuous BrainVision recordings organized into four frequency-based sessions. Values are preserved at the deposited 1000 Hz rate.",
+  "methods_description": "EEG was acquired with a Neuroscan Synamps2 system (64 channels, vertex reference, 1000 Hz, 0.1-100 Hz band-pass, 50 Hz notch). Each epoch lasted 5.14 s (5.0 s visual stimulation plus 0.14 s post-offset). Epochs were concatenated into four discontinuous BrainVision recordings per participant, with no additional filtering or resampling.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "SSVEP"
+    },
+    {
+      "term": "steady-state visual evoked potentials"
+    },
+    {
+      "term": "visual stimulation"
+    },
+    {
+      "term": "modulation depth"
+    },
+    {
+      "term": "Evoked Potentials, Visual",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
+    }
+  ],
+  "source_hash": "9496d33929dbc3d91ff170bb640ae0825b41fb4b839f8172cbd17594b14aec9b"
+}
