@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001674-blue)](https://doi.org/10.82901/nemar.nm001674)
+
 # An open dataset for human SSVEPs in the frequency range of 1-60 Hz
 
 This is a BIDS EEG derivative of the stimulus-locked EEG epochs in the pinned Figshare v1 release. It contains every downloadable EEG recording file in that release: 15 participant MAT files (`data_s1_64.mat` through `data_s15_64.mat`).
