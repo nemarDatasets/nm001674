@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "An open dataset for human SSVEPs in the frequency range of 1-60 Hz",
-  "description": "A BIDS EEG derivative of an open steady-state visual evoked potential (SSVEP) dataset covering stimulation frequencies from 1 to 60 Hz at two modulation depths. It contains stimulus-locked 5.14 s epochs from 15 participants, recorded with 64 channels at 1000 Hz and organized into four frequency-partitioned sessions per participant. The derivative converts the deposited MAT epoch matrices into discontinuous BrainVision recordings with event annotations.",
-  "methods_description": "EEG was acquired with a Neuroscan Synamps2 system (64 channels, vertex reference, 1000 Hz sampling, 0.1-100 Hz band-pass, 50 Hz notch). Each epoch lasted 5.14 s (5.0 s visual stimulation plus 0.14 s post-offset). Source epochs were concatenated into four discontinuous BrainVision recordings per participant, with values cast from float64 to float32 and no additional filtering or resampling.",
+  "description": "A BIDS EEG derivative of an open steady-state visual evoked potential (SSVEP) dataset covering stimulation frequencies of 1-60 Hz at two modulation depths. It contains stimulus-locked 5.14 s epochs from 15 participants, recorded with a 64-channel system at 1000 Hz and converted from the pinned Figshare v1 release into discontinuous BrainVision recordings, organized into four frequency-partition sessions.",
+  "methods_description": "EEG was acquired with a Neuroscan Synamps2 system (64 channels, vertex reference, 1000 Hz, 0.1-100 Hz band-pass, 50 Hz notch). Each epoch lasted 5.14 s (5.0 s visual stimulation plus 0.14 s post-offset). Pre-epoched MAT data were concatenated per participant into four BrainVision recordings, with float64 values cast to float32 and no further filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -30,9 +30,6 @@
     },
     {
       "term": "visual stimulation"
-    },
-    {
-      "term": "frequency range 1-60 Hz"
     },
     {
       "term": "modulation depth"
@@ -79,7 +76,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "404216b0c08bbaf3ee3cc13e9f87a4e4a58ae71572453f4d213dfb77db342012"
+  "source_hash": "1a9cdf21977a7f1c0ba0a31a5307828cdaf9a20dd7be0950ed6da8b01d83be61"
 }
