@@ -1,14 +1,48 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "An open dataset for human SSVEPs in the frequency range of 1-60 Hz",
+  "description": "A BIDS EEG derivative of an open steady-state visual evoked potential (SSVEP) dataset covering stimulation frequencies from 1 to 60 Hz at two modulation depths. It contains stimulus-locked 5.14 s epochs from 15 participants, recorded with 64 channels at 1000 Hz and organized into four frequency-partitioned sessions per participant. The derivative converts the deposited MAT epoch matrices into discontinuous BrainVision recordings with event annotations.",
+  "methods_description": "EEG was acquired with a Neuroscan Synamps2 system (64 channels, vertex reference, 1000 Hz sampling, 0.1-100 Hz band-pass, 50 Hz notch). Each epoch lasted 5.14 s (5.0 s visual stimulation plus 0.14 s post-offset). Source epochs were concatenated into four discontinuous BrainVision recordings per participant, with values cast from float64 to float32 and no additional filtering or resampling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Meng Gu": {
       "orcid": "0000-0001-5038-125X"
     },
-    "Weihua Pei": {},
+    "Weihua Pei": {
+      "orcid": "0000-0002-1631-0199"
+    },
     "Xiaorong Gao": {},
-    "Yijun Wang": {}
+    "Yijun Wang": {
+      "orcid": "0000-0002-8161-2150"
+    }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "SSVEP"
+    },
+    {
+      "term": "steady-state visual evoked potentials"
+    },
+    {
+      "term": "visual stimulation"
+    },
+    {
+      "term": "frequency range 1-60 Hz"
+    },
+    {
+      "term": "modulation depth"
+    },
+    {
+      "term": "Evoked Potentials, Visual",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.23641017.v1",
@@ -31,14 +65,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "An open dataset for human SSVEPs in the frequency range of 1-60 Hz",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "26.47 GB (61 files)"
   ],
@@ -50,29 +81,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "A BIDS EEG derivative of stimulus-locked steady-state visual evoked potential (SSVEP) epochs from a public Figshare release, covering stimulation frequencies of 1-60 Hz at two modulation depths. It contains 64-channel recordings from 15 participants, converted from pre-epoched MAT files into discontinuous BrainVision recordings organized into four frequency-based sessions. Values are preserved at the deposited 1000 Hz rate.",
-  "methods_description": "EEG was acquired with a Neuroscan Synamps2 system (64 channels, vertex reference, 1000 Hz, 0.1-100 Hz band-pass, 50 Hz notch). Each epoch lasted 5.14 s (5.0 s visual stimulation plus 0.14 s post-offset). Epochs were concatenated into four discontinuous BrainVision recordings per participant, with no additional filtering or resampling.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "SSVEP"
-    },
-    {
-      "term": "steady-state visual evoked potentials"
-    },
-    {
-      "term": "visual stimulation"
-    },
-    {
-      "term": "modulation depth"
-    },
-    {
-      "term": "Evoked Potentials, Visual",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
-    }
-  ],
-  "source_hash": "9496d33929dbc3d91ff170bb640ae0825b41fb4b839f8172cbd17594b14aec9b"
+  "source_hash": "404216b0c08bbaf3ee3cc13e9f87a4e4a58ae71572453f4d213dfb77db342012"
 }
