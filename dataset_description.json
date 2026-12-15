@@ -27,7 +27,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "h2-t1-s4 HDF5 epoch-to-BrainVision conversion",
+      "Name": "HDF5 epoch-to-BrainVision conversion",
       "Version": "1.0.0",
       "Description": "Ordering of deposited epoch values into discontinuous BrainVision recordings; float64 values cast to float32."
     },
